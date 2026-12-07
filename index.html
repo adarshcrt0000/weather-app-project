@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🌤️ Weather Now</h1>
+  </header>
+
+  <!-- Search box -->
+  <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Enter city name...">
+    <button id="searchBtn">Search</button>
+  </div>
+
+  <!-- Message for loading / errors -->
+  <p id="message"></p>
+
+  <!-- Main weather card -->
+  <main class="weather-card">
+    <h2 class="city" id="city">Bhopal</h2>
+    <p class="date" id="date">--</p>
+
+    <div class="icon" id="icon">☀️</div>
+    <p class="temperature" id="temp">--°C</p>
+    <p class="condition" id="condition">--</p>
+
+    <div class="details">
+      <div class="detail-box">
+        <p class="label">Humidity</p>
+        <p class="value" id="humidity">--%</p>
+      </div>
+      <div class="detail-box">
+        <p class="label">Wind</p>
+        <p class="value" id="wind">-- km/h</p>
+      </div>
+      <div class="detail-box">
+        <p class="label">Pressure</p>
+        <p class="value" id="pressure">-- hPa</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- 3-day forecast (filled by JavaScript) -->
+  <section class="forecast" id="forecast"></section>
+
+  <footer>
+    <p>Made by me · Data from Open-Meteo.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
